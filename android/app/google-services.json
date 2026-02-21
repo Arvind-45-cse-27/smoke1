@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "963422777751",
+    "project_id": "smokeapp-85464",
+    "storage_bucket": "smokeapp-85464.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963422777751:android:f4c2e909de6f9ff94254d2",
+        "android_client_info": {
+          "package_name": "com.example.smoke"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADlh9N2BAmICMzpLnl0O4stzU2Sje5xUQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
